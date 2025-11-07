@@ -63,34 +63,73 @@ Phần mềm Quản lý Ký túc xá giúp Ban quản lý và sinh viên dễ d�
 
 ## 🚀 Hướng dẫn chạy dự án
 
+### 📋 Yêu cầu hệ thống
+
+- Node.js (v14 trở lên)
+- MySQL (v5.7 trở lên)
+- npm hoặc yarn
+- Expo CLI (cho mobile app)
+
 ### 📁 1. Backend (Node.js + MySQL)
 
+#### Bước 1: Cài đặt dependencies
 ```bash
 cd server
 npm install
+```
+
+#### Bước 2: Cấu hình database
+- Tạo database MySQL với tên `quanly_ktx`
+- Import schema từ file `database.sql` (nếu có)
+- Cấu hình kết nối trong file `config/database.js`:
+  ```javascript
+  host: "localhost",
+  user: "root",
+  password: "",
+  database: "quanly_ktx"
+  ```
+
+#### Bước 3: Chạy server
+```bash
 npm start
-🧪 Tài khoản demo:
+```
 
-Admin: admin@gmail.com / 1
+Server sẽ chạy tại: `http://localhost:3000` (hoặc port được cấu hình)
 
-Sinh viên: nga2@gmail.com / 1
+### 💻 2. Frontend Web (ReactJS)
 
-💻 2. Frontend Web (ReactJS)
-bash
-Sao chép
-Chỉnh sửa
+```bash
 cd client
 npm install
 npm start
-📱 3. Mobile App (React Native)
-Yêu cầu cài đặt Expo CLI
+```
 
-bash
-Sao chép
-Chỉnh sửa
-cd mobile
+Web app sẽ chạy tại: `http://localhost:5173`
+
+### 📱 3. Mobile App (React Native)
+
+#### Yêu cầu: Cài đặt Expo CLI
+```bash
+npm install -g expo-cli
+```
+
+#### Chạy ứng dụng
+```bash
+cd client_mobile
 npm install
 npx expo start
+```
+
+Scan QR code bằng Expo Go app trên điện thoại để xem ứng dụng.
+
+### 🧪 Tài khoản demo
+
+- **Admin**: admin@gmail.com / 1
+- **Sinh viên**: nga2@gmail.com / 1
+
+---
+
+## 📸 Giao diện ứng dụng
 
 
 ![image](https://github.com/user-attachments/assets/edca9ca3-6eee-4f9a-ad14-e130b9ba5af7)
